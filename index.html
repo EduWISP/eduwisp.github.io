@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="it">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>EduWISP — Gestione open source dei dispositivi delle scuole</title>
+  <meta name="description" content="EduWISP: piattaforma open source e gratuita per la gestione dei dispositivi delle scuole, con gestione scolastica, Family Control e prevenzione del cyberbullismo.">
+  <link rel="icon" href="favicon.ico" sizes="any">
+  <link rel="icon" href="eduwisp-mark.svg" type="image/svg+xml">
+  <style>
+    :root { --blu: #163E73; --verde: #14866C; --testo: #1b1f24; --sfondo: #ffffff; --tenue: #5b6470; }
+    @media (prefers-color-scheme: dark) { :root { --blu: #9cc0f0; --verde: #2EC4A0; --testo: #e6e8eb; --sfondo: #0d1117; --tenue: #9aa4b0; } }
+    * { box-sizing: border-box; }
+    body { margin: 0; font-family: system-ui, -apple-system, "Segoe UI", Cantarell, Ubuntu, sans-serif; color: var(--testo); background: var(--sfondo); line-height: 1.6; }
+    main { max-width: 52rem; margin: 0 auto; padding: 2.5rem 1.25rem 3rem; }
+    header img { height: 72px; width: auto; }
+    h1 { font-size: 1.6rem; line-height: 1.3; margin: 1.5rem 0 .5rem; color: var(--blu); }
+    h2 { font-size: 1.2rem; margin-top: 2.2rem; color: var(--blu); }
+    .stato { border-left: 4px solid var(--verde); padding: .6rem 1rem; background: color-mix(in srgb, var(--verde) 10%, transparent); }
+    .azioni { display: flex; flex-wrap: wrap; gap: .75rem; margin: 1.5rem 0; }
+    .azioni a { display: inline-block; padding: .7rem 1.1rem; border-radius: .5rem; text-decoration: none; font-weight: 600; border: 2px solid var(--blu); color: var(--blu); }
+    .azioni a.primario { background: var(--blu); color: var(--sfondo); }
+    a:focus-visible { outline: 3px solid var(--verde); outline-offset: 2px; }
+    ul { padding-left: 1.2rem; }
+    footer { margin-top: 3rem; font-size: .9rem; color: var(--tenue); border-top: 1px solid color-mix(in srgb, var(--tenue) 30%, transparent); padding-top: 1rem; }
+    a { color: var(--blu); }
+  </style>
+</head>
+<body>
+<main>
+  <header>
+    <picture>
+      <source srcset="eduwisp-logo-dark.svg" media="(prefers-color-scheme: dark)">
+      <img src="eduwisp-logo.svg" alt="EduWISP" width="430" height="72">
+    </picture>
+  </header>
+
+  <h1>Gestione open source e gratuita dei dispositivi delle scuole</h1>
+  <p>EduWISP aiuta le scuole a gestire i tablet della didattica, con regole chiare e rispettose degli studenti. Unisce gestione dei dispositivi, gestione scolastica, un <strong>Family Control facoltativo</strong> scelto dalle famiglie e strumenti per la <strong>prevenzione del cyberbullismo</strong>.</p>
+
+  <p class="stato"><strong>Stato:</strong> progettazione e primo prototipo. Il software non è ancora pronto per l'uso nelle scuole.</p>
+
+  <div class="azioni">
+    <a class="primario" href="/docs/">Leggi la documentazione</a>
+    <a href="https://github.com/EduWISP">Codice su GitHub</a>
+    <a href="https://github.com/EduWISP/docs/discussions">Partecipa</a>
+  </div>
+
+  <h2>Principi</h2>
+  <ul>
+    <li><strong>Solo software libero e gratuito</strong>: dove servirebbe un servizio proprietario, costruiamo l'alternativa.</li>
+    <li><strong>Rispetto della legge e dei minori</strong>: GDPR e normativa italiana sono un vincolo, non un'opzione. Nessuna sorveglianza nascosta.</li>
+    <li><strong>La scuola decide per i propri dispositivi, la famiglia sceglie liberamente</strong> se usare il Family Control.</li>
+    <li><strong>Installabile in proprio</strong> su server Debian, o in cloud.</li>
+    <li><strong>Modulare</strong>: ogni modulo ha un proprio repository e può essere preso in carico da chiunque.</li>
+  </ul>
+
+  <h2 lang="en">In English</h2>
+  <p lang="en">EduWISP is a free and open-source platform to manage school-owned devices, with school management, an optional parent-chosen Family Control and cyberbullying prevention tools. It is in the design and early prototype phase. <a href="/docs/en/">Read the documentation in English</a>.</p>
+
+  <footer>
+    <p>EduWISP — progetto open source. Codice: AGPL-3.0-or-later. Testi: CC BY-SA 4.0. Nome e logo EduWISP esclusi dalle licenze aperte (<a href="/docs/progetto/marchio/">politica del marchio</a>).</p>
+    <p>Questo sito non usa cookie, non traccia i visitatori e non carica risorse esterne.</p>
+  </footer>
+</main>
+</body>
+</html>
