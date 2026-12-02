@@ -4,64 +4,42 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>EduWISP — Gestione open source dei dispositivi delle scuole</title>
-  <meta name="description" content="EduWISP: piattaforma open source e gratuita per la gestione dei dispositivi delle scuole, con gestione scolastica, Family Control e prevenzione del cyberbullismo.">
+  <meta name="description" content="EduWISP: piattaforma open source e gratuita per i dispositivi delle scuole e, se la famiglia lo sceglie, per quelli personali dei figli.">
   <link rel="icon" href="favicon.ico" sizes="any">
   <link rel="icon" href="eduwisp-mark.svg" type="image/svg+xml">
-  <style>
-    :root { --blu: #163E73; --verde: #14866C; --testo: #1b1f24; --sfondo: #ffffff; --tenue: #5b6470; }
-    @media (prefers-color-scheme: dark) { :root { --blu: #9cc0f0; --verde: #2EC4A0; --testo: #e6e8eb; --sfondo: #0d1117; --tenue: #9aa4b0; } }
-    * { box-sizing: border-box; }
-    body { margin: 0; font-family: system-ui, -apple-system, "Segoe UI", Cantarell, Ubuntu, sans-serif; color: var(--testo); background: var(--sfondo); line-height: 1.6; }
-    main { max-width: 52rem; margin: 0 auto; padding: 2.5rem 1.25rem 3rem; }
-    header img { height: 72px; width: auto; }
-    h1 { font-size: 1.6rem; line-height: 1.3; margin: 1.5rem 0 .5rem; color: var(--blu); }
-    h2 { font-size: 1.2rem; margin-top: 2.2rem; color: var(--blu); }
-    .stato { border-left: 4px solid var(--verde); padding: .6rem 1rem; background: color-mix(in srgb, var(--verde) 10%, transparent); }
-    .azioni { display: flex; flex-wrap: wrap; gap: .75rem; margin: 1.5rem 0; }
-    .azioni a { display: inline-block; padding: .7rem 1.1rem; border-radius: .5rem; text-decoration: none; font-weight: 600; border: 2px solid var(--blu); color: var(--blu); }
-    .azioni a.primario { background: var(--blu); color: var(--sfondo); }
-    a:focus-visible { outline: 3px solid var(--verde); outline-offset: 2px; }
-    ul { padding-left: 1.2rem; }
-    footer { margin-top: 3rem; font-size: .9rem; color: var(--tenue); border-top: 1px solid color-mix(in srgb, var(--tenue) 30%, transparent); padding-top: 1rem; }
-    a { color: var(--blu); }
-  </style>
+  <link rel="stylesheet" href="stile.css">
 </head>
 <body>
+<header class="testata">
+  <a href="index.html" class="logo"><picture>
+    <source srcset="eduwisp-logo-dark.svg" media="(prefers-color-scheme: dark)">
+    <img src="eduwisp-logo.svg" alt="EduWISP, pagina iniziale" width="287" height="48">
+  </picture></a>
+  <nav aria-label="Menu principale"><a href="index.html" aria-current=page>Inizio</a><a href="scuola.html">Scuola</a><a href="famiglia.html">Famiglia</a><a href="studenti.html">Studenti</a><a href="/docs/">Documentazione</a></nav>
+</header>
 <main>
-  <header>
-    <picture>
-      <source srcset="eduwisp-logo-dark.svg" media="(prefers-color-scheme: dark)">
-      <img src="eduwisp-logo.svg" alt="EduWISP" width="430" height="72">
-    </picture>
-  </header>
-
-  <h1>Gestione open source e gratuita dei dispositivi delle scuole</h1>
-  <p>EduWISP aiuta le scuole a gestire i tablet della didattica, con regole chiare e rispettose degli studenti. Unisce gestione dei dispositivi, gestione scolastica, un <strong>Family Control facoltativo</strong> scelto dalle famiglie e strumenti per la <strong>prevenzione del cyberbullismo</strong>.</p>
-
-  <p class="stato"><strong>Stato:</strong> progettazione e primo prototipo. Il software non è ancora pronto per l'uso nelle scuole. Puoi vedere l'<a href="https://demo.eduwisp.org">ambiente di prova</a> (solo dati fittizi): accedi con utente <code>demo</code> e password <code>demo</code>, in sola lettura.</p>
-
-  <div class="azioni">
-    <a class="primario" href="/docs/">Leggi la documentazione</a>
-    <a href="https://github.com/EduWISP">Codice su GitHub</a>
-    <a href="https://github.com/EduWISP/docs/discussions">Partecipa</a>
-  </div>
-
-  <h2>Principi</h2>
-  <ul>
-    <li><strong>Solo software libero e gratuito</strong>: dove servirebbe un servizio proprietario, costruiamo l'alternativa.</li>
-    <li><strong>Rispetto della legge e dei minori</strong>: GDPR e normativa italiana sono un vincolo, non un'opzione. Nessuna sorveglianza nascosta.</li>
-    <li><strong>La scuola decide per i propri dispositivi, la famiglia sceglie liberamente</strong> se usare il Family Control.</li>
-    <li><strong>Installabile in proprio</strong> su server Debian, o in cloud.</li>
-    <li><strong>Modulare</strong>: ogni modulo ha un proprio repository e può essere preso in carico da chiunque.</li>
-  </ul>
-
-  <h2 lang="en">In English</h2>
-  <p lang="en">EduWISP is a free and open-source platform to manage school-owned devices, with school management, an optional parent-chosen Family Control and cyberbullying prevention tools. It is in the design and early prototype phase. <a href="/docs/en/">Read the documentation in English</a>. Try the <a href="https://demo.eduwisp.org">demo</a> (fictitious data only): user <code>demo</code>, password <code>demo</code>, read-only.</p>
-
-  <footer>
-    <p>EduWISP — progetto open source. Codice: AGPL-3.0-or-later. Testi: CC BY-SA 4.0. Nome e logo EduWISP esclusi dalle licenze aperte (<a href="/docs/progetto/marchio/">politica del marchio</a>).</p>
-    <p>Questo sito non usa cookie, non traccia i visitatori e non carica risorse esterne.</p>
-  </footer>
+<p class="stato"><strong>Prototipo:</strong> il software non è ancora pronto per l'uso reale. Provalo solo con dati inventati.</p>
+<h1>Chi sei? Scegli e ti spieghiamo cosa fare</h1>
+<div class="colonne">
+  <section class="scheda"><svg class="icona" width="64" height="64" viewBox="0 0 48 48" aria-hidden="true"><rect width="48" height="48" rx="10" fill="#6D28D9"/><path transform="translate(7.2 7.2) scale(1.4)" fill="#fff" d="M4,10v7h3v-7H4zM10,10v7h3v-7h-3zM2,22h19v-3H2v3zM16,10v7h3v-7h-3zM11.5,1L2,6v2h19V6l-9.5,-5z"/></svg><h2>Scuola</h2><p>Dirigente, coordinatore, docente o reparto IT.</p><a class="bottone" href="scuola.html">Sono della scuola</a><figure class="qr"><svg role="img" aria-label="QR: Apri il portale di prova" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 140 140" class="segno"><g transform="scale(4)"><path fill="#fff" d="M0 0h35v35h-35z"/><path class="qrline" stroke="#000" d="M3 3.5h7m1 0h1m1 0h1m1 0h2m1 0h6m1 0h7m-29 1h1m5 0h1m3 0h2m3 0h2m3 0h1m1 0h1m5 0h1m-29 1h1m1 0h3m1 0h1m3 0h1m2 0h4m2 0h1m2 0h1m1 0h3m1 0h1m-29 1h1m1 0h3m1 0h1m2 0h1m3 0h2m2 0h1m4 0h1m1 0h3m1 0h1m-29 1h1m1 0h3m1 0h1m1 0h9m1 0h3m1 0h1m1 0h3m1 0h1m-29 1h1m5 0h1m1 0h4m3 0h1m1 0h2m1 0h1m1 0h1m5 0h1m-29 1h7m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h7m-20 1h3m1 0h3m4 0h1m-20 1h7m2 0h1m6 0h1m5 0h2m3 0h1m-29 1h1m1 0h1m1 0h1m2 0h1m3 0h2m2 0h1m1 0h4m1 0h3m1 0h1m1 0h1m-27 1h3m1 0h1m1 0h1m1 0h1m1 0h2m1 0h1m1 0h1m2 0h4m1 0h1m-24 1h1m6 0h2m3 0h1m1 0h1m4 0h3m1 0h1m1 0h1m-27 1h1m3 0h3m5 0h6m2 0h1m1 0h1m1 0h4m-29 1h3m1 0h1m2 0h2m2 0h2m1 0h1m1 0h1m1 0h5m1 0h2m1 0h2m-29 1h1m1 0h1m3 0h2m1 0h3m1 0h1m7 0h1m1 0h1m-23 1h5m3 0h8m3 0h3m1 0h2m2 0h1m-29 1h2m1 0h2m1 0h1m1 0h2m1 0h1m5 0h1m7 0h2m-27 1h1m2 0h2m3 0h4m1 0h1m1 0h1m1 0h8m2 0h2m-29 1h1m2 0h1m2 0h2m2 0h3m1 0h4m2 0h1m1 0h1m2 0h2m-27 1h1m2 0h1m1 0h1m1 0h1m4 0h3m1 0h1m1 0h3m1 0h2m1 0h1m1 0h1m-28 1h1m1 0h1m2 0h2m2 0h2m2 0h2m1 0h2m1 0h9m-20 1h2m6 0h1m1 0h1m1 0h1m3 0h2m2 0h1m-29 1h7m1 0h1m1 0h1m4 0h1m3 0h2m1 0h1m1 0h1m-25 1h1m5 0h1m1 0h1m1 0h3m1 0h3m1 0h3m3 0h2m-26 1h1m1 0h3m1 0h1m1 0h2m5 0h1m1 0h1m2 0h7m-27 1h1m1 0h3m1 0h1m1 0h3m3 0h1m3 0h4m1 0h1m3 0h2m-29 1h1m1 0h3m1 0h1m1 0h1m1 0h7m2 0h6m2 0h1m-28 1h1m5 0h1m1 0h2m1 0h1m2 0h2m4 0h1m3 0h1m2 0h1m-28 1h7m5 0h1m4 0h1m4 0h1m1 0h1m1 0h1"/></g></svg>
+<figcaption><a href="https://demo.eduwisp.org/accedi/">Apri il portale di prova</a></figcaption></figure></section>
+  <section class="scheda"><svg class="icona" width="64" height="64" viewBox="0 0 48 48" aria-hidden="true"><rect width="48" height="48" rx="10" fill="#0F766E"/><path transform="translate(7.2 7.2) scale(1.4)" fill="#fff" d="M16,11c1.66,0 2.99,-1.34 2.99,-3S17.66,5 16,5c-1.66,0 -3,1.34 -3,3s1.34,3 3,3zM8,11c1.66,0 2.99,-1.34 2.99,-3S9.66,5 8,5C6.34,5 5,6.34 5,8s1.34,3 3,3zM8,13c-2.33,0 -7,1.17 -7,3.5V19h14v-2.5c0,-2.33 -4.67,-3.5 -7,-3.5zM16,13c-0.29,0 -0.62,0.02 -0.97,0.05 1.16,0.84 1.97,1.97 1.97,3.45V19h6v-2.5c0,-2.33 -4.67,-3.5 -7,-3.5z"/></svg><h2>Famiglia</h2><p>Segui i tuoi figli: tempo, app e, se vuoi, posizione.</p><a class="bottone" href="famiglia.html">Sono un genitore</a><div class="due"><div><svg class="icona" width="40" height="40" viewBox="0 0 48 48" aria-hidden="true"><rect width="48" height="48" rx="10" fill="#0F766E"/><path transform="translate(7.2 7.2) scale(1.4)" fill="#fff" d="M16,11c1.66,0 2.99,-1.34 2.99,-3S17.66,5 16,5c-1.66,0 -3,1.34 -3,3s1.34,3 3,3zM8,11c1.66,0 2.99,-1.34 2.99,-3S9.66,5 8,5C6.34,5 5,6.34 5,8s1.34,3 3,3zM8,13c-2.33,0 -7,1.17 -7,3.5V19h14v-2.5c0,-2.33 -4.67,-3.5 -7,-3.5zM16,13c-0.29,0 -0.62,0.02 -0.97,0.05 1.16,0.84 1.97,1.97 1.97,3.45V19h6v-2.5c0,-2.33 -4.67,-3.5 -7,-3.5z"/></svg><figure class="qr"><svg role="img" aria-label="QR: EduWISP Famiglia" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 156 156" class="segno"><g transform="scale(4)"><path fill="#fff" d="M0 0h39v39h-39z"/><path class="qrline" stroke="#000" d="M3 3.5h7m2 0h6m1 0h6m1 0h1m2 0h7m-33 1h1m5 0h1m3 0h1m1 0h5m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m5 0h1m-33 1h1m1 0h3m1 0h1m1 0h1m2 0h3m2 0h1m2 0h1m1 0h3m2 0h1m1 0h3m1 0h1m-33 1h1m1 0h3m1 0h1m1 0h1m2 0h2m1 0h1m1 0h2m4 0h2m2 0h1m1 0h3m1 0h1m-33 1h1m1 0h3m1 0h1m1 0h1m1 0h3m2 0h1m1 0h5m1 0h1m2 0h1m1 0h3m1 0h1m-33 1h1m5 0h1m1 0h1m2 0h1m2 0h4m2 0h1m1 0h1m3 0h1m5 0h1m-33 1h7m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h7m-25 1h2m1 0h2m2 0h1m4 0h3m-23 1h1m1 0h5m3 0h1m1 0h4m1 0h1m1 0h1m2 0h1m1 0h1m1 0h5m-29 1h1m1 0h1m3 0h3m1 0h1m5 0h3m2 0h2m1 0h2m1 0h2m1 0h1m-32 1h1m2 0h5m3 0h1m2 0h3m3 0h1m6 0h1m1 0h2m-31 1h1m1 0h3m3 0h1m1 0h1m2 0h1m4 0h4m1 0h1m1 0h1m1 0h3m-31 1h2m2 0h1m1 0h2m1 0h1m2 0h1m2 0h1m1 0h1m1 0h1m2 0h2m1 0h1m2 0h2m1 0h1m-32 1h2m1 0h1m3 0h4m3 0h7m1 0h2m2 0h1m4 0h2m-33 1h1m1 0h1m3 0h1m5 0h1m1 0h1m5 0h1m1 0h1m1 0h3m1 0h4m-32 1h1m3 0h2m1 0h4m1 0h3m1 0h1m4 0h2m2 0h2m1 0h3m-31 1h2m4 0h1m1 0h1m2 0h2m1 0h1m1 0h3m3 0h1m2 0h1m1 0h2m3 0h1m-32 1h2m1 0h1m3 0h1m1 0h1m5 0h4m1 0h1m1 0h1m1 0h3m1 0h4m-33 1h1m2 0h4m1 0h2m1 0h1m1 0h1m1 0h1m4 0h1m4 0h1m1 0h2m1 0h2m-32 1h3m4 0h2m4 0h1m1 0h1m2 0h1m1 0h3m1 0h9m-33 1h1m1 0h2m2 0h1m3 0h1m1 0h1m1 0h2m1 0h1m4 0h1m1 0h1m2 0h3m-30 1h2m2 0h2m1 0h1m1 0h2m1 0h1m1 0h2m1 0h4m1 0h2m2 0h1m2 0h1m2 0h1m-33 1h1m2 0h1m2 0h2m1 0h1m1 0h2m2 0h1m1 0h1m4 0h1m5 0h1m2 0h1m-32 1h1m2 0h1m4 0h1m2 0h1m1 0h1m1 0h1m3 0h4m5 0h4m-32 1h1m1 0h7m2 0h2m2 0h3m4 0h1m1 0h5m3 0h1m-25 1h1m1 0h2m2 0h1m1 0h6m2 0h1m3 0h1m1 0h3m-33 1h7m2 0h1m5 0h1m2 0h1m2 0h1m1 0h2m1 0h1m1 0h1m1 0h2m-32 1h1m5 0h1m1 0h1m4 0h3m4 0h2m1 0h2m3 0h4m-32 1h1m1 0h3m1 0h1m1 0h5m1 0h2m1 0h1m1 0h1m4 0h6m1 0h1m-32 1h1m1 0h3m1 0h1m1 0h3m4 0h1m2 0h4m2 0h2m2 0h5m-33 1h1m1 0h3m1 0h1m1 0h2m1 0h6m1 0h1m3 0h2m2 0h2m1 0h1m-30 1h1m5 0h1m2 0h2m3 0h2m3 0h4m2 0h2m1 0h1m1 0h1m-31 1h7m1 0h2m1 0h1m3 0h3m1 0h1m2 0h3m1 0h2m3 0h1"/></g></svg>
+<figcaption><a href="https://play.google.com/apps/testing/org.eduwisp.famiglia">EduWISP Famiglia</a></figcaption></figure><p>Sul tuo telefono. Solo invitati al test.</p></div><div><svg class="icona" width="40" height="40" viewBox="0 0 48 48" aria-hidden="true"><rect width="48" height="48" rx="10" fill="#C2410C"/><path transform="translate(7.2 7.2) scale(1.4)" fill="#fff" d="M12,1L3,5v6c0,5.55 3.84,10.74 9,12 5.16,-1.26 9,-6.45 9,-12V5l-9,-4zM10,17l-4,-4 1.41,-1.41L10,14.17l6.59,-6.59L18,9l-8,8z"/></svg><figure class="qr"><svg role="img" aria-label="QR: Controllo familiare" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 156 156" class="segno"><g transform="scale(4)"><path fill="#fff" d="M0 0h39v39h-39z"/><path class="qrline" stroke="#000" d="M3 3.5h7m1 0h2m2 0h3m3 0h1m3 0h1m3 0h7m-33 1h1m5 0h1m1 0h1m1 0h5m1 0h1m1 0h3m1 0h1m1 0h1m1 0h1m5 0h1m-33 1h1m1 0h3m1 0h1m1 0h1m1 0h2m1 0h1m6 0h4m2 0h1m1 0h3m1 0h1m-33 1h1m1 0h3m1 0h1m3 0h1m1 0h1m1 0h4m1 0h3m1 0h2m1 0h1m1 0h3m1 0h1m-33 1h1m1 0h3m1 0h1m1 0h1m3 0h1m1 0h2m2 0h2m1 0h1m4 0h1m1 0h3m1 0h1m-33 1h1m5 0h1m5 0h1m1 0h1m8 0h2m1 0h1m5 0h1m-33 1h7m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h7m-24 1h3m1 0h1m1 0h1m3 0h1m2 0h1m-23 1h1m2 0h7m1 0h1m2 0h1m1 0h2m5 0h3m2 0h1m1 0h3m-33 1h1m4 0h1m2 0h1m1 0h1m1 0h5m2 0h6m3 0h3m-31 1h1m1 0h2m2 0h2m1 0h1m1 0h1m1 0h1m1 0h1m1 0h2m1 0h1m1 0h2m1 0h1m2 0h5m-33 1h2m1 0h1m1 0h1m2 0h6m2 0h2m7 0h3m2 0h3m-32 1h3m2 0h1m1 0h1m1 0h1m2 0h1m1 0h2m2 0h2m1 0h1m1 0h1m1 0h2m4 0h1m-31 1h1m4 0h2m2 0h1m2 0h3m6 0h1m1 0h1m1 0h1m-27 1h1m3 0h3m3 0h1m1 0h9m4 0h1m2 0h2m-31 1h3m4 0h3m4 0h1m1 0h1m1 0h1m1 0h1m1 0h2m1 0h1m2 0h3m1 0h1m-30 1h2m1 0h1m2 0h2m1 0h1m1 0h3m2 0h1m2 0h1m1 0h5m-26 1h1m4 0h3m2 0h1m1 0h1m1 0h5m4 0h1m1 0h1m1 0h3m-33 1h2m1 0h5m1 0h1m1 0h3m1 0h2m1 0h2m1 0h1m1 0h1m3 0h1m1 0h2m1 0h1m-33 1h2m1 0h1m3 0h1m2 0h1m1 0h3m3 0h1m1 0h1m1 0h1m2 0h1m2 0h3m1 0h1m-32 1h2m1 0h3m2 0h3m2 0h2m1 0h1m1 0h1m3 0h2m2 0h1m1 0h1m-30 1h2m2 0h2m7 0h3m2 0h2m2 0h2m1 0h1m1 0h2m1 0h1m-31 1h1m1 0h1m1 0h6m5 0h2m4 0h6m4 0h2m-33 1h1m1 0h2m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m2 0h2m2 0h1m3 0h1m2 0h1m2 0h1m-31 1h2m3 0h3m2 0h2m1 0h3m2 0h1m4 0h6m-21 1h2m1 0h2m1 0h3m1 0h1m3 0h1m1 0h1m3 0h1m1 0h1m-31 1h7m1 0h1m3 0h4m3 0h2m2 0h2m1 0h1m1 0h1m1 0h1m-31 1h1m5 0h1m1 0h2m2 0h2m2 0h1m3 0h1m1 0h3m3 0h3m1 0h1m-33 1h1m1 0h3m1 0h1m1 0h8m2 0h3m1 0h7m2 0h2m-33 1h1m1 0h3m1 0h1m1 0h8m2 0h3m1 0h1m1 0h2m1 0h1m1 0h4m-33 1h1m1 0h3m1 0h1m3 0h3m2 0h2m2 0h1m4 0h2m1 0h6m-33 1h1m5 0h1m2 0h2m1 0h2m1 0h2m2 0h2m1 0h2m2 0h3m1 0h3m-33 1h7m1 0h2m1 0h1m1 0h2m1 0h2m1 0h1m3 0h3m1 0h2"/></g></svg>
+<figcaption><a href="https://demo.eduwisp.org/app/eduwisp-controllo-familiare.apk">Controllo familiare</a></figcaption></figure><p>Sul dispositivo di tuo figlio.</p></div></div></section>
+  <section class="scheda"><svg class="icona" width="64" height="64" viewBox="0 0 48 48" aria-hidden="true"><rect width="48" height="48" rx="10" fill="#1D4ED8"/><path transform="translate(7.2 7.2) scale(1.4)" fill="#fff" d="M5,13.18v4L12,21l7,-3.82v-4L12,17l-7,-3.82zM12,3L1,9l11,6 9,-4.91V17h2V9L12,3z"/></svg><h2>Studenti</h2><p>Come funziona il tablet della scuola e cosa puoi chiedere.</p><a class="bottone" href="studenti.html">Sono uno studente</a><p>L'app <strong>Studente</strong> si installa da sola sul tablet della scuola: non devi scaricarla.</p></section>
+</div>
+<h2>I nostri principi</h2>
+<ul>
+  <li><strong>Software libero e gratuito.</strong></li>
+  <li><strong>Rispetto dei minori e della legge:</strong> nessuna sorveglianza nascosta, nessuna lettura dei messaggi.</li>
+  <li><strong>La scuola decide per i suoi dispositivi, la famiglia per i propri.</strong> La scuola non vede mai la posizione.</li>
+</ul>
+<p><a href="https://demo.eduwisp.org">Ambiente di prova</a> (dati inventati, utente <code>demo</code>, password <code>demo</code>, solo lettura) · <a href="https://github.com/EduWISP">Codice su GitHub</a> · <a href="https://github.com/EduWISP/docs/discussions">Partecipa</a></p>
+<section lang="en" class="inglese"><h2>In English</h2><p>EduWISP is a free and open-source platform to manage school-owned devices, with an optional, parent-chosen family control. Pick School, Family or Students for step-by-step instructions (in Italian). Early prototype: use invented data only. <a href="/docs/en/">Documentation in English</a>.</p></section>
+<footer>
+  <p>EduWISP — progetto open source. Codice: AGPL-3.0-or-later. Testi: CC BY-SA 4.0. Nome e logo EduWISP esclusi dalle licenze aperte (<a href="/docs/progetto/marchio/">politica del marchio</a>). Simboli: Material Icons, Apache-2.0.</p>
+  <p>Questo sito non usa cookie, non traccia i visitatori e non carica risorse esterne.</p>
+</footer>
 </main>
 </body>
 </html>
