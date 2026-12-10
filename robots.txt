@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://eduwisp.org/sitemap.xml
+Sitemap: https://eduwisp.org/docs/sitemap.xml
