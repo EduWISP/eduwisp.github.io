@@ -1,0 +1,141 @@
+<!doctype html>
+<html lang="it">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>EduWISP — Scarica la ISO di installazione</title>
+  <meta name="description" content="Scarica la ISO unica di EduWISP: un installatore grafico guidato che, a scelta, installa il server Scuola e/o Famiglia, il Proxy o il Backup, con disco cifrato. Versione beta: solo dati di esempio.">
+  <link rel="icon" href="favicon.ico" sizes="any">
+  <link rel="icon" href="eduwisp-mark.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="stile.css">
+  <link rel="canonical" href="https://eduwisp.org/download.html">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="EduWISP">
+  <meta property="og:locale" content="it_IT">
+  <meta property="og:title" content="EduWISP — Scarica la ISO di installazione">
+  <meta property="og:description" content="ISO unica con installatore guidato e disco cifrato: Scuola, Famiglia, Proxy o Backup. Beta, solo dati di esempio.">
+  <meta property="og:url" content="https://eduwisp.org/download.html">
+  <meta property="og:image" content="https://eduwisp.org/eduwisp-og.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="EduWISP — Scarica la ISO di installazione">
+  <meta name="twitter:description" content="ISO unica con installatore guidato e disco cifrato: Scuola, Famiglia, Proxy o Backup. Beta, solo dati di esempio.">
+  <meta name="twitter:image" content="https://eduwisp.org/eduwisp-og.png">
+</head>
+<body>
+<header class="testata">
+  <a href="index.html" class="logo"><picture>
+    <source srcset="eduwisp-logo-dark.svg" media="(prefers-color-scheme: dark)">
+    <img src="eduwisp-logo.svg" alt="EduWISP, pagina iniziale" width="287" height="48">
+  </picture></a>
+  <nav aria-label="Menu principale"><a href="index.html">Home</a><a href="scuola.html">Scuola</a><a href="famiglia.html">Famiglia</a><a href="studenti.html">Studenti</a><a href="download.html" aria-current=page>Scarica</a><a href="/docs/" target="_blank" rel="noopener noreferrer">Documentazione</a></nav>
+</header>
+
+<section class="hero">
+  <div class="hero-dentro">
+    <div>
+      <span class="distintivo">ISO unica · <b>v1.0.1</b></span>
+      <h1>Scarica EduWISP e installa il tuo server</h1>
+      <p>Una sola immagine avviabile, con un <strong>installatore grafico guidato</strong> in stile appliance: scegli i componenti, rispondi a poche domande e il server si installa da solo, con il <strong>disco dei dati cifrato</strong>. Debian 13, anche con Secure Boot.</p>
+      <div class="azioni">
+        <a class="bottone-oro" href="https://github.com/EduWISP/eduwisp-iso/releases/download/v1.0.1/eduwisp-1.0.1-amd64.iso">Scarica la ISO (v1.0.1)</a>
+        <a class="bottone-fantasma" href="https://github.com/EduWISP/eduwisp-iso/releases/tag/v1.0.1" target="_blank" rel="noopener noreferrer">Dettagli del rilascio</a>
+      </div>
+      <p class="pie-note">🧪 <strong>Versione beta, non per la produzione.</strong> Usa solo dati di esempio, mai dati veri di minori. L'installatore è per ora in italiano.</p>
+    </div>
+  </div>
+</section>
+
+<main>
+<section class="blocco">
+  <h2>Scegli i componenti all'avvio</h2>
+  <p class="inglese">Durante l'installazione decidi cosa deve essere questa macchina. Scuola e Famiglia possono stare insieme; Proxy e Backup vanno ognuno su una macchina dedicata.</p>
+  <div class="colonne">
+    <section class="scheda"><h2>🏫 Scuola</h2><p>Il server della scuola: registro, dispositivi, app Studente. Può importare un istituto dimostrativo con dati di esempio.</p></section>
+    <section class="scheda"><h2>👪 Famiglia</h2><p>Il controllo familiare: posizione e uso dei telefoni e dei computer dei figli, deciso dai genitori.</p></section>
+    <section class="scheda"><h2>🛡️ Proxy</h2><p>Il reverse proxy che pubblica gli altri server su Internet, con filtro anti-attacchi al bordo. Su una macchina dedicata.</p></section>
+    <section class="scheda"><h2>💾 Backup</h2><p>L'archivio cifrato dei backup dei server EduWISP. Su una macchina dedicata, mai esposta a Internet.</p></section>
+  </div>
+</section>
+
+<section class="blocco">
+  <h2>Che cosa ti serve</h2>
+  <ul>
+    <li>Un PC o una VM a 64 bit, 2 CPU, 4 GB di RAM, Internet.</li>
+    <li>Un disco da almeno 20 GB (consigliati 40) per il sistema. Per il Backup serve <strong>un secondo disco</strong> per gli archivi.</li>
+    <li>BIOS o UEFI, anche con <strong>Secure Boot</strong> attivo.</li>
+    <li>In una VM prevedi i backup (per esempio Proxmox Backup Server); su hardware almeno un RAID 1.</li>
+  </ul>
+</section>
+
+<section class="blocco">
+  <h2>Installa in pochi passi</h2>
+  <ol class="passi">
+    <li>Scrivi la ISO su una chiavetta USB (o montala nella VM) e avvia da lì.</li>
+    <li>Scegli i <strong>componenti</strong>, poi rispondi: disco, rete, domini, rete di amministrazione, apertura dei dati, amministratore.</li>
+    <li><strong>Scrivi il codice dei dati e conservalo fuori dal server:</strong> serve se l'apertura automatica non funziona.</li>
+    <li>Togli la ISO e riavvia: il primo avvio installa tutto da solo in circa 10 minuti.</li>
+  </ol>
+  <p class="inglese">Dopo l'installazione entri la prima volta via SSH dalla rete di amministrazione e il server ti fa cambiare la password e mettere la tua chiave. C'è anche un pannello web di gestione su <code>https://IP:9443</code>.</p>
+</section>
+
+<section class="blocco">
+  <h2>Verifica il download</h2>
+  <p>Controlla l'impronta del file scaricato:</p>
+  <pre><code>sha256sum -c eduwisp-1.0.1-amd64.iso.sha256</code></pre>
+  <p>Per la massima sicurezza verifica anche la <strong>firma GPG di EduWISP</strong> (il file <code>.asc</code>, quando presente nel rilascio):</p>
+  <pre><code>gpg --import chiave-rilasci.asc          # dal repository eduwisp-iso
+gpg --verify eduwisp-1.0.1-amd64.iso.asc eduwisp-1.0.1-amd64.iso</code></pre>
+  <p class="inglese">Impronta della chiave: <code>4581 2A28 3534 41A7 D49E&nbsp; 637B E7FE 0850 F550 CB95</code>.</p>
+</section>
+
+<section class="blocco">
+  <h2>Preferisci costruirla tu?</h2>
+  <p>La ISO è riproducibile: i pacchetti arrivano da Debian (con firme verificate) e il codice è pubblico.</p>
+  <div class="azioni">
+    <a class="bottone-fantasma" href="https://github.com/EduWISP/eduwisp-iso" target="_blank" rel="noopener noreferrer">Codice della ISO</a>
+    <a class="bottone-fantasma" href="https://github.com/EduWISP/eduwisp-iso/releases" target="_blank" rel="noopener noreferrer">Tutti i rilasci</a>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="pie-dentro">
+    <div>
+      <h4>EduWISP</h4>
+      <ul>
+        <li><a href="scuola.html">Per la scuola</a></li>
+        <li><a href="famiglia.html">Per la famiglia</a></li>
+        <li><a href="studenti.html">Per gli studenti</a></li>
+        <li><a href="https://demo.eduwisp.org" target="_blank" rel="noopener noreferrer">Ambiente di prova</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>Documentazione</h4>
+      <ul>
+        <li><a href="/docs/" target="_blank" rel="noopener noreferrer">In italiano</a></li>
+        <li><a href="/docs/en/" target="_blank" rel="noopener noreferrer">In English</a></li>
+        <li><a href="/docs/progetto/marchio/" target="_blank" rel="noopener noreferrer">Politica del marchio</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>Progetto</h4>
+      <ul>
+        <li><a href="https://github.com/EduWISP" target="_blank" rel="noopener noreferrer">Codice su GitHub</a></li>
+        <li><a href="https://github.com/EduWISP/docs/discussions" target="_blank" rel="noopener noreferrer">Partecipa</a></li>
+        <li><a href="/docs/" target="_blank" rel="noopener noreferrer">Decisioni (ADR)</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>Comunità</h4>
+      <ul>
+        <li><a href="https://github.com/EduWISP/docs/discussions" target="_blank" rel="noopener noreferrer">Scuole e università</a></li>
+        <li><a href="/docs/en/" target="_blank" rel="noopener noreferrer">For contributors</a></li>
+      </ul>
+    </div>
+  </div>
+  <p class="pie-note">EduWISP — progetto open source. Codice: AGPL-3.0-or-later. Testi: CC BY-SA 4.0. Nome e logo EduWISP esclusi dalle licenze aperte (<a href="/docs/progetto/marchio/" target="_blank" rel="noopener noreferrer">politica del marchio</a>). Simboli: Material Icons, Apache-2.0. Questo sito non usa cookie, non traccia i visitatori e non carica risorse esterne.</p>
+</footer>
+</body>
+</html>
