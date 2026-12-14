@@ -81,6 +81,20 @@
 </section>
 
 <section class="blocco">
+  <h2>In che ordine installare</h2>
+  <p>Se metti <strong>tutto su una macchina sola</strong> (all-in-one, come la demo) non c'è un ordine: scegli i componenti all'avvio e il primo avvio configura da sé.</p>
+  <p>Se invece <strong>distribuisci i componenti su più macchine</strong>, installale in quest'ordine, perché dipendono l'una dall'altra:</p>
+  <ol class="passi">
+    <li><strong>DNS e indirizzo pubblico</strong> (prerequisito): i domini devono già puntare all'indirizzo del proxy.</li>
+    <li><strong>Backup</strong>: non dipende da nessuno ed è pronto a ricevere gli archivi quando gli altri server partiranno.</li>
+    <li><strong>Server applicativi</strong> (prima la scuola, poi la famiglia): avviano il filtro anti-attacchi locale, si agganciano al backup e partono con un certificato provvisorio autofirmato.</li>
+    <li><strong>Proxy</strong> (il bordo): pubblica i server su Internet via SNI e deve quindi conoscere i server applicativi già attivi; da qui l'indirizzo pubblico inizia a instradare il traffico.</li>
+    <li><strong>Certificati pubblici</strong>: con proxy e DNS attivi, dal pannello di gestione ogni server applicativo passa dal certificato provvisorio a <strong>Let's Encrypt</strong> (verifica via HTTP attraverso il proxy, oppure via DNS).</li>
+  </ol>
+  <p class="inglese">In breve: <strong>DNS → Backup → Applicativi → Proxy → Certificati</strong>. La guida completa, con comandi e verifiche, è nella <a href="/docs/" target="_blank" rel="noopener noreferrer">documentazione</a>.</p>
+</section>
+
+<section class="blocco">
   <h2>Verifica il download</h2>
   <p>Controlla l'impronta del file scaricato:</p>
   <pre><code>sha256sum -c eduwisp-1.0.6-amd64.iso.sha256</code></pre>
