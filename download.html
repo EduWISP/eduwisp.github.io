@@ -84,9 +84,10 @@
   <h2>Verifica il download</h2>
   <p>Controlla l'impronta del file scaricato:</p>
   <pre><code>sha256sum -c eduwisp-1.0.6-amd64.iso.sha256</code></pre>
-  <p>Per la massima sicurezza verifica anche la <strong>firma GPG di EduWISP</strong> (il file <code>.asc</code>, quando presente nel rilascio):</p>
+  <p>Per la massima sicurezza verifica anche la <strong>firma GPG di EduWISP</strong>: ogni rilascio include il file <code>.asc</code> accanto alla ISO.</p>
   <pre><code>gpg --import chiave-rilasci.asc          # dal repository eduwisp-iso
 gpg --verify eduwisp-1.0.6-amd64.iso.asc eduwisp-1.0.6-amd64.iso</code></pre>
+  <p>La firma è valida se compare <code>EduWISP rilasci (firma delle ISO)</code> e l'impronta qui sotto. L'avviso «questa chiave non è certificata con una firma fidata» è normale la prima volta e non intacca la validità.</p>
   <p class="inglese">Impronta della chiave: <code>4581 2A28 3534 41A7 D49E&nbsp; 637B E7FE 0850 F550 CB95</code>.</p>
 </section>
 
