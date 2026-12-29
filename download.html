@@ -13,14 +13,14 @@
   <meta property="og:site_name" content="EduWISP">
   <meta property="og:locale" content="it_IT">
   <meta property="og:title" content="EduWISP — Scarica la ISO di installazione">
-  <meta property="og:description" content="ISO unica con installatore guidato e disco cifrato: Scuola, Famiglia, Proxy o Backup. In prova, solo dati di esempio.">
+  <meta property="og:description" content="ISO unica con installatore guidato e disco cifrato: Scuola, Famiglia, Proxy, Backup o Dashboard dei server. In prova, solo dati di esempio.">
   <meta property="og:url" content="https://eduwisp.org/download.html">
   <meta property="og:image" content="https://eduwisp.org/eduwisp-og.png">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="EduWISP — Scarica la ISO di installazione">
-  <meta name="twitter:description" content="ISO unica con installatore guidato e disco cifrato: Scuola, Famiglia, Proxy o Backup. In prova, solo dati di esempio.">
+  <meta name="twitter:description" content="ISO unica con installatore guidato e disco cifrato: Scuola, Famiglia, Proxy, Backup o Dashboard dei server. In prova, solo dati di esempio.">
   <meta name="twitter:image" content="https://eduwisp.org/eduwisp-og.png">
 </head>
 <body>
@@ -50,12 +50,13 @@
 <main>
 <section class="blocco">
   <h2>Scegli i componenti all'avvio</h2>
-  <p class="inglese">Durante l'installazione decidi cosa deve essere questa macchina. Scuola e Famiglia possono stare insieme; Proxy e Backup vanno ognuno su una macchina dedicata.</p>
+  <p class="inglese">Durante l'installazione decidi cosa deve essere questa macchina. Scuola e Famiglia possono stare insieme; Proxy, Backup e Dashboard vanno ognuno su una macchina dedicata.</p>
   <div class="colonne">
     <section class="scheda"><h2>🏫 Scuola</h2><p>Il server della scuola: registro, dispositivi, app Studente. Può importare un istituto dimostrativo con dati di esempio.</p></section>
     <section class="scheda"><h2>👪 Famiglia</h2><p>Il controllo familiare: posizione e uso dei telefoni e dei computer dei figli, deciso dai genitori.</p></section>
     <section class="scheda"><h2>🛡️ Proxy</h2><p>Il reverse proxy che pubblica gli altri server su Internet, con filtro anti-attacchi al bordo. Su una macchina dedicata.</p></section>
     <section class="scheda"><h2>💾 Backup</h2><p>L'archivio cifrato dei backup dei server EduWISP. Su una macchina dedicata, mai esposta a Internet.</p></section>
+    <section class="scheda"><h2>🧭 Dashboard dei server</h2><p>Per l'amministrazione IT: stato, aggiornamenti, backup, reinstallazione e ripristino di tutti i server da una sola interfaccia, con accesso a due fattori. Solo dalla rete locale.</p></section>
   </div>
 </section>
 
@@ -90,8 +91,9 @@
     <li><strong>Server applicativi</strong> (prima la scuola, poi la famiglia): avviano il filtro anti-attacchi locale, si agganciano al backup e partono con un certificato provvisorio autofirmato.</li>
     <li><strong>Proxy</strong> (il bordo): pubblica i server su Internet via SNI e deve quindi conoscere i server applicativi già attivi; da qui l'indirizzo pubblico inizia a instradare il traffico.</li>
     <li><strong>Certificati pubblici</strong>: con proxy e DNS attivi, dal pannello di gestione ogni server applicativo passa dal certificato provvisorio a <strong>Let's Encrypt</strong> (verifica via HTTP attraverso il proxy, oppure via DNS).</li>
+    <li><strong>Dashboard dei server</strong>: per ultima, quando gli altri ci sono tutti; si collega a ognuno con chiavi legate a un solo comando.</li>
   </ol>
-  <p class="inglese">In breve: <strong>DNS → Backup → Applicativi → Proxy → Certificati</strong>. La guida completa, con comandi e verifiche, è nella <a href="/docs/" target="_blank" rel="noopener noreferrer">documentazione</a>.</p>
+  <p class="inglese">In breve: <strong>DNS → Backup → Applicativi → Proxy → Certificati → Dashboard</strong>. La guida completa, con comandi e verifiche, è nella <a href="/docs/" target="_blank" rel="noopener noreferrer">documentazione</a>.</p>
 </section>
 
 <section class="blocco">
